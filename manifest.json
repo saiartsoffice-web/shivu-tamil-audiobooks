@@ -1,0 +1,13 @@
+
+{
+  "name": "SHIVU TAMIL AUDIOBOOKS",
+  "short_name": "SHIVU AUDIO",
+  "description": "தமிழ் ஆடியோ புத்தகங்கள்",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#160e18",
+  "theme_color": "#310707",
+  "lang": "ta"
+}
