@@ -2,102 +2,249 @@
 <!DOCTYPE html>
 <html lang="ta">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shivu Tamil Audiobooks - சிறந்த தமிழ் நூல்களை ஆடியோ புத்தகங்களாகக் கேளுங்கள்.">
-  <meta name="theme-color" content="#17132b">
-  <title>SHIVU TAMIL AUDIOBOOKS | தமிழ் ஆடியோ புத்தகங்கள்</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #100e1c;
-      color: white;
-      line-height: 1.6;
-    }
-    header {
-      padding: 18px;
-      text-align: center;
-      background: #201936;
-    }
-    header h1 { color: #f5c66a; margin: 0; font-size: 25px; }
-    header p { margin: 5px 0 0; color: #ddd; }
-    .hero {
-      padding: 55px 20px;
-      text-align: center;
-      background: linear-gradient(135deg,#34204f,#111827);
-    }
-    .hero h2 { font-size: 30px; color: #f5c66a; }
-    .hero p { color: #eee; }
-    .btn {
-      display: inline-block;
-      padding: 12px 22px;
-      margin: 8px;
-      border-radius: 25px;
-      background: #f5c66a;
-      color: #17132b;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .section { padding: 25px 18px; text-align: center; }
-    .section h2 { color: #f5c66a; }
-    .book {
-      background: #211c32;
-      border: 1px solid #514064;
-      border-radius: 12px;
-      padding: 20px;
-      margin: 15px auto;
-      max-width: 420px;
-    }
-    footer {
-      padding: 25px;
-      text-align: center;
-      background: #201936;
-      color: #ddd;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#260b0b">
+<meta name="description" content="SHIVU TAMIL AUDIOBOOKS - 34 தமிழ் ஆடியோ புத்தகங்கள். தமிழ் இலக்கியம், புராணம், ஆன்மீகம் மற்றும் தத்துவ நூல்கள்.">
+<title>SHIVU TAMIL AUDIOBOOKS | 34 தமிழ் ஆடியோ புத்தகங்கள்</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#160e18;
+ color:#fff;
+}
+header{
+ background:linear-gradient(135deg,#310707,#641b0c);
+ text-align:center;
+ padding:28px 12px;
+ border-bottom:4px solid #e8b94e;
+}
+header h1{color:#ffdb72;font-size:25px;margin:5px}
+header p{margin:8px;color:#fff0cf}
+.hero{
+ text-align:center;
+ padding:38px 15px;
+ background:linear-gradient(135deg,#39204c,#171529);
+}
+.hero h2{font-size:30px;color:#ffd36a}
+.hero p{font-size:17px}
+.btn{
+ display:inline-block;
+ padding:13px 22px;
+ background:#f3c75f;
+ color:#32120b;
+ text-decoration:none;
+ border-radius:30px;
+ font-weight:bold;
+ margin:8px 4px;
+}
+.section{padding:22px 13px;max-width:1100px;margin:auto}
+.section h2{text-align:center;color:#ffd36a}
+.search{
+ width:100%;
+ padding:14px;
+ border-radius:10px;
+ border:1px solid #a88a55;
+ background:#fff;
+ font-size:16px;
+ margin:12px 0;
+}
+.filters{text-align:center;margin-bottom:20px}
+.filters button{
+ background:#39223c;
+ color:white;
+ border:1px solid #b58d50;
+ border-radius:20px;
+ padding:9px 13px;
+ margin:4px;
+}
+.filters button.active{background:#e9bb57;color:#26120b}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:13px;
+}
+.book{
+ background:#281d31;
+ border:1px solid #70533f;
+ border-radius:13px;
+ padding:16px;
+}
+.book .number{color:#dcb95c;font-size:13px}
+.book h3{font-size:17px;min-height:48px}
+.price{font-size:23px;color:#ffcf64;font-weight:bold}
+.buy{
+ display:block;
+ text-align:center;
+ background:#eac05c;
+ color:#25120b;
+ padding:10px;
+ text-decoration:none;
+ border-radius:8px;
+ font-weight:bold;
+ margin-top:12px;
+}
+.info{
+ text-align:center;
+ background:#281d31;
+ padding:25px 12px;
+ margin-top:25px;
+}
+footer{
+ text-align:center;
+ background:#310b0b;
+ padding:22px;
+ color:#f6dba1;
+}
+</style>
 </head>
+
 <body>
-  <header>
-    <h1>SHIVU TAMIL AUDIOBOOKS</h1>
-    <p>தமிழ் நூல்கள் இனி உங்கள் காதுகளில்!</p>
-  </header>
 
-  <section class="hero">
-    <h2>வாசிக்க நேரமில்லையா?</h2>
-    <p>உங்களுக்குப் பிடித்த தமிழ் நூல்களைக் கேட்டு மகிழுங்கள்.</p>
-    <a class="btn" href="https://shivutamilaudiobooks.gumroad.com/">
-      ஆடியோ புத்தகங்களை வாங்க
-    </a>
-  </section>
+<header>
+<h1>SHIVU TAMIL AUDIOBOOKS</h1>
+<p>தமிழ் நூல்கள் இனி உங்கள் காதுகளில்!</p>
+<p>தமிழ் இலக்கியம் • ஆன்மீகம் • புராணங்கள் • தத்துவம்</p>
+</header>
 
-  <section class="section">
-    <h2>எங்களது ஆடியோ புத்தகங்கள்</h2>
+<section class="hero">
+<h2>வாசிக்க நேரமில்லையா?</h2>
+<p>உங்களுக்குப் பிடித்த தமிழ் நூல்களைக் கேட்டு மகிழுங்கள்!</p>
+<p><strong>34 சிறந்த தமிழ் ஆடியோ புத்தகங்கள்</strong></p>
+<a class="btn" href="#books">புத்தகங்களைப் பாருங்கள்</a>
+<a class="btn" href="https://shivutamilaudiobooks.gumroad.com/">Gumroad Store</a>
+</section>
+
+<section class="section" id="books">
+<h2>எங்களது 34 ஆடியோ புத்தகங்கள்</h2>
+
+<input class="search" id="search" type="search"
+placeholder="புத்தகத்தின் பெயரைத் தேடுங்கள்...">
+
+<div class="filters">
+<button class="active" data-cat="all">அனைத்தும்</button>
+<button data-cat="கல்கி">கல்கி</button>
+<button data-cat="அவ்வையார்">அவ்வையார்</button>
+<button data-cat="இலக்கியம்">இலக்கியம்</button>
+<button data-cat="தத்துவம்">தத்துவம்</button>
+<button data-cat="புராணம்">புராணம்</button>
+<button data-cat="இதிகாசம்">இதிகாசம்</button>
+</div>
+
+<div class="grid" id="bookList"></div>
+<p id="empty" style="display:none;text-align:center">
+புத்தகம் கிடைக்கவில்லை.
+</p>
+</section>
+
+<section class="info">
+<h2 style="color:#ffd36a">எங்களிடம் ஆடியோ புத்தகங்களைப் பெறுங்கள்</h2>
+<p>Gumroad வழியாக ஆடியோ புத்தகங்களை வாங்கலாம்.</p>
+<a class="btn" href="https://shivutamilaudiobooks.gumroad.com/">
+ஆடியோ புத்தகங்களை வாங்க
+</a>
+<p>WhatsApp: 9043413161</p>
+<a class="btn" href="https://wa.me/919043413161">
+WhatsApp மூலம் தொடர்புகொள்ள
+</a>
+<p>
+Storytel-ல் கேட்க:
+<a style="color:#ffd36a" href="https://www.storytel.com/tv/narrators/sathiya-sai-1124052?page=2">
+Sathiya Sai Narrator
+</a>
+</p>
+</section>
+
+<footer>
+<h3>SHIVU TAMIL AUDIOBOOKS</h3>
+<p>தமிழ் நூல்களின் இனிய ஒலி அனுபவம்.</p>
+<p>© 2026 SHIVU TAMIL AUDIOBOOKS</p>
+</footer>
+
+<script>
+const books = [
+["கல்கியின் பார்த்திபன் கனவு – பாகம் 1",900,"கல்கி"],
+["கல்கியின் பார்த்திபன் கனவு – பாகம் 2",900,"கல்கி"],
+["கல்கியின் பார்த்திபன் கனவு – பாகம் 3",900,"கல்கி"],
+["கல்கியின் பார்த்திபன் கனவு – முழுமையும்",2500,"கல்கி"],
+["கல்கியின் பொன்னியின் செல்வன் – பாகம் 1",900,"கல்கி"],
+["கல்கியின் பொன்னியின் செல்வன் – பாகம் 2",900,"கல்கி"],
+["கல்கியின் பொன்னியின் செல்வன் – பாகம் 3",900,"கல்கி"],
+["ஔவையாரின் ஆத்திசூடி",300,"அவ்வையார்"],
+["ஔவையாரின் நல்வழி",300,"அவ்வையார்"],
+["ஔவையாரின் முதுரை",300,"அவ்வையார்"],
+["ஔவையாரின் கொன்றை வேந்தன்",300,"அவ்வையார்"],
+["ஔவையாரின் நீதி நூல்கள்",1200,"அவ்வையார்"],
+["சண்டியல்யனின் அர்த்த சாஸ்திரம்",1000,"இலக்கியம்"],
+["சிலப்பதிகாரம் – கதை வடிவில்",450,"இலக்கியம்"],
+["மணிமேகலை – கதை வடிவில்",450,"இலக்கியம்"],
+["வளையாபதி – கதை வடிவில்",300,"இலக்கியம்"],
+["குண்டலகேசி – கதை வடிவில்",300,"இலக்கியம்"],
+["சீவக சிந்தாமணி – கதை வடிவில்",300,"இலக்கியம்"],
+["ஐம்பெரும் காப்பியம் – கதை வடிவில்",1500,"இலக்கியம்"],
+["ஜென் தத்துவக் கதைகள்",500,"தத்துவம்"],
+["சூஃபி தத்துவக் கதைகள்",500,"தத்துவம்"],
+["விஷ்ணுவின் தசாவதாரக் கதைகள்",800,"தத்துவம்"],
+["சைவ சித்தாந்தம் உண்மை விளக்கம்",1500,"தத்துவம்"],
+["விஷ்ணு புராணம் – அம்சம் 1",900,"புராணம்"],
+["விஷ்ணு புராணம் – அம்சம் 2",900,"புராணம்"],
+["விஷ்ணு புராணம் – அம்சம் 3",900,"புராணம்"],
+["விநாயகர் புராணம்",1500,"புராணம்"],
+["கந்த புராணம்",1500,"புராணம்"],
+["கருட புராணம் – முழுமையும்",1600,"புராணம்"],
+["ராமாயணம் – முழுமையும்",2500,"இதிகாசம்"],
+["மகாபாரதம் – முழுமையும்",2500,"இதிகாசம்"],
+["பகவத் கீதை – எளிய தமிழில் முழுமையும்",1600,"இதிகாசம்"],
+["மகாபாரத கிளைக் கதைகள்",500,"இதிகாசம்"],
+["ராமாயண கிளைக் கதைகள்",500,"இதிகாசம்"]
+];
+
+let category = "all";
+
+function render(){
+ const q = document.getElementById("search").value.toLowerCase();
+ const list = document.getElementById("bookList");
+ list.innerHTML = "";
+ let count = 0;
+
+ books.forEach((b,i)=>{
+  if((category==="all" || b[2]===category) &&
+     b[0].toLowerCase().includes(q)){
+    count++;
+    list.innerHTML += `
     <div class="book">
-      <h3>தமிழ் இலக்கியம்</h3>
-      <p>சிறந்த தமிழ் இலக்கிய நூல்களைக் கேளுங்கள்.</p>
-    </div>
-    <div class="book">
-      <h3>ஆன்மீக நூல்கள்</h3>
-      <p>ஞானம், பக்தி மற்றும் தத்துவ நூல்கள்.</p>
-    </div>
-    <div class="book">
-      <h3>வரலாற்று நாவல்கள்</h3>
-      <p>தமிழின் புகழ்பெற்ற வரலாற்றுப் படைப்புகள்.</p>
-    </div>
-  </section>
+      <div class="number">ஆடியோ புத்தகம் ${i+1} / 34</div>
+      <h3>${b[0]}</h3>
+      <div class="price">₹ ${b[1].toLocaleString("en-IN")}</div>
+      <a class="buy"
+       href="https://shivutamilaudiobooks.gumroad.com/"
+       target="_blank" rel="noopener">
+       வாங்க இங்கே அழுத்தவும்
+      </a>
+    </div>`;
+  }
+ });
+ document.getElementById("empty").style.display =
+ count ? "none" : "block";
+}
 
-  <section class="section">
-    <h2>எங்களைத் தொடர்புகொள்ள</h2>
-    <a class="btn" href="https://wa.me/919043413161">
-      WhatsApp தொடர்பு
-    </a>
-  </section>
+document.getElementById("search").addEventListener("input",render);
 
-  <footer>
-    <p>© 2026 SHIVU TAMIL AUDIOBOOKS</p>
-    <p>தமிழ் நூல்களின் இனிய ஒலி அனுபவம்.</p>
-  </footer>
+document.querySelectorAll(".filters button").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  document.querySelectorAll(".filters button").forEach(x=>
+   x.classList.remove("active"));
+  btn.classList.add("active");
+  category=btn.dataset.cat;
+  render();
+ });
+});
+
+render();
+</script>
+
 </body>
 </html>
