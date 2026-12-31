@@ -2,12 +2,24 @@
 {
   "name": "SHIVU TAMIL AUDIOBOOKS",
   "short_name": "SHIVU AUDIO",
-  "description": "தமிழ் ஆடியோ புத்தகங்கள்",
+  "description": "34 தமிழ் ஆடியோ புத்தகங்கள்",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#160e18",
   "theme_color": "#310707",
-  "lang": "ta"
+  "lang": "ta",
+  "icons": [
+    {
+      "src": "./shivu-audiobooks-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./shivu-audiobooks-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
